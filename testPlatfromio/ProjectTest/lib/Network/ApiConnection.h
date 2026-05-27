@@ -15,7 +15,7 @@ class ApiConnection{
         ApiConnection(const char* ssid, const char* password, const char* endpointUrl);
 
         //Metodo de conecion a wifi
-        void connectWifi();
+        void connectWiFi();
 
         //Envia datos json al backend
         bool sendPostRequest(const String& jsonPayload);

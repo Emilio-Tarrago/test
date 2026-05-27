@@ -6,7 +6,7 @@ ApiConnection::ApiConnection(const char* ssid, const char* password, const char*
     this->endpointUrl = endpointUrl;
 }
 
-void ApiConnection::connectWifi(){
+void ApiConnection::connectWiFi(){
     Serial.print("Connecting to WiFi: ");
     Serial.println(this->ssid);
 
